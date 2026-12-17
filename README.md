@@ -8,7 +8,7 @@ Minimal academic homepage: https://lihaowei-01.github.io/
 - `styles.css`: responsive layout and typography.
 - `assets/cameu-paper.pdf`: author-provided CaMeU paper.
 - `assets/haowei-li.jpg`: author-provided profile photo.
-- `assets/evoscm-overview.png`, `assets/cameu-framework.png`, `assets/savl-framework.png`: representative method figures.
+- `assets/evoscm-overview.png`, `assets/cameu-motivation.png`, `assets/savl-framework.png`: representative research figures.
 
 No build step or external runtime dependencies. Serve this folder with any static HTTP server to preview.
 
