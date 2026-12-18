@@ -21,9 +21,10 @@ nav { display: flex; gap: 25px; font-size: 16px; }
 nav a { color: var(--muted); }
 .about { display: grid; grid-template-columns: minmax(0, 1fr) 190px; gap: 42px; align-items: start; padding: 42px 0 34px; }
 h1 { font-size: 42px; line-height: 1.2; letter-spacing: -.02em; font-weight: 400; }
-h1 span { font: 400 23px/1.4 'SimSun', serif; color: var(--muted); letter-spacing: .04em; margin-left: 14px; }
+h1 span { font: 400 23px/1.4 'Microsoft YaHei', 'PingFang SC', sans-serif; color: var(--muted); letter-spacing: .04em; margin-left: 14px; }
 .identity { color: var(--muted); font-size: 16px; margin: 8px 0 20px; }
 .about-copy > p:not(.identity) + p { margin-top: 12px; }
+.about-copy > p.translation { margin-top: 10px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif; font-size: 16px; line-height: 1.85; color: var(--muted); }
 .portrait { width: 190px; height: 228px; object-fit: cover; object-position: 50% 35%; margin-top: 4px; }
 .contact-links { display: flex; gap: 7px 21px; flex-wrap: wrap; font-size: 16px; margin-top: 18px; }
 main > section:not(.about) { padding: 28px 0; border-top: 1px solid var(--line); }
